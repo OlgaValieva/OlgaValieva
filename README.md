@@ -8,8 +8,8 @@ Backend engineer with professional experience building Go services for industria
 
 - **Backend:** Go, REST APIs, microservices, SQL, C/C++
 - **Data and messaging:** PostgreSQL, Redis, Apache Kafka
-- **Identity and access:** Active Directory, LDAP, Keycloak, SSO, RBAC
-- **Infrastructure:** Docker, Kubernetes, OpenShift, Helm, GitLab CI/CD
+- **Identity and access:** Active Directory, LDAP, Keycloak, SSO
+- **Infrastructure:** Docker, Kubernetes, OpenShift, GitLab CI/CD
 - **Quality and observability:** unit and integration testing, Prometheus, Jaeger
 
 ## Industrial engineering background
