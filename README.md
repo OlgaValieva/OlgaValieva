@@ -8,7 +8,7 @@ My main tools are Go, PostgreSQL, Kafka and Redis. I also work with Keycloak, Ac
 
 ## A few results from my work
 
-- Reduced event journal delivery latency from 2–3 seconds to 0.2 seconds using Centrifugo and WebSocket.
+- Reduced event journal delivery latency from 2–3 seconds to 0.2 seconds using Centrifugo and WebSocket, shortening the delivery chain from three hops to one.
 - Reduced a query over 50,000 rows from 0.6 to 0.3 seconds after moving calculation data from JSON to PostgreSQL.
 - Added shared readiness/liveness checks to 40 Go services and worked on tracing in 12 services.
 - Fixed HTTP 500 errors caused by insufficient PostgreSQL connections, found during a load test with 150 concurrent requests and 706 requests per second.
